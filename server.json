@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.dramapilot/dramapilot",
+  "title": "DramaPilot",
+  "description": "Make short dramas from one sentence: outline, scripts, images, storyboards, and finished episodes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://dramapilot.com/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dramapilot.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "DramaPilot API key, sent as: Bearer dp_live_xxx",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

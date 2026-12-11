@@ -1,0 +1,21 @@
+{
+  "name": "dramapilot",
+  "version": "1.0.0",
+  "description": "Make short dramas from one sentence with DramaPilot: outline, scripts, images, storyboards, and finished episodes.",
+  "settings": [
+    {
+      "name": "DramaPilot API key",
+      "description": "Your own DramaPilot API key (dp_live_...). Calls use your own DramaPilot credits.",
+      "envVar": "DRAMAPILOT_API_KEY",
+      "sensitive": true
+    }
+  ],
+  "mcpServers": {
+    "dramapilot": {
+      "httpUrl": "https://dramapilot.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DRAMAPILOT_API_KEY}"
+      }
+    }
+  }
+}
