@@ -1,0 +1,26 @@
+{
+  "name": "dramapilot",
+  "displayName": "DramaPilot",
+  "version": "1.0.0",
+  "description": "Make short dramas from one sentence: outline, scripts, images, storyboards, and finished episodes.",
+  "author": {
+    "name": "DramaPilot"
+  },
+  "homepage": "https://dramapilot.com/mcp",
+  "repository": "https://github.com/ppwawaw/dramapilot-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "short-drama", "storyboards"],
+  "logo": "icon.png",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "DRAMAPILOT_API_KEY": {
+        "type": "string",
+        "title": "DramaPilot API key",
+        "description": "Your own DramaPilot API key (dp_live_...). Calls use your own DramaPilot credits."
+      }
+    },
+    "required": ["DRAMAPILOT_API_KEY"]
+  },
+  "mcpServers": "./mcp.json"
+}
